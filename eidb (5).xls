@@ -1,0 +1,4207 @@
+
+
+<script type="text/javascript">
+
+    function ChNull(val) {
+        var val
+
+        if (val.length == 0) {
+            alert("Please Enter value !");
+            val.focus();
+            return false;
+        }
+
+    }
+
+    function ChNumber(val) {
+        var val
+
+        if (/[^0-9.]/.test(val)) {
+            alert("Please enter numeric value!");
+            val.focus();
+            return false;
+        }
+
+    }
+
+    function ChBadChar(val) {
+        var val
+
+        if (/[^0-9.a-zA-Z ]/.test(val)) {
+            alert("Please enter alphanumeric, . and space only!");
+            val.focus();
+            return false;
+        }
+
+    }
+</script>
+<html>
+
+<head>
+<title>Export Import Data Bank</title>
+</head>
+
+<body>
+
+<form method="post" name="form1" action="ecomExcel.asp">
+
+
+</form>
+<p ALIGN="center"><font size="5"><strong>
+Department of Commerce<BR> </font></STRONG>
+<font size="4"><strong><U>Export Import Data Bank<BR></U> 
+ Export :: Commodity-wise</font></STRONG></p>
+
+
+<p align=right>Dated:
+5/3/2025<BR>Values in Rs. Lacs<br>
+ Sorted on HSCode
+ </p>
+
+<font color=red size=1>* ITC HS Code of the Commodity is either dropped or re-allocated and the unit of the commodity may be changed from April 2023. </font>
+<table border="1" width="100%" cellpadding="3" cellspacing="0">
+  <tr>
+    <th bgcolor="#336600" width="5%"><font face="Arial" color="#ffffff" size="2">S.No.</font> </th>
+	<th bgcolor="#336600" width="8%"><font face="Arial" color="#ffffff" size="2">HSCode</font> </th>
+	<th bgcolor="#336600" width="45%"><font face="Arial" color="#ffffff" size="2">Commodity</font> </th>
+    <th bgcolor="#336600" width="10%"><font face="Arial" color="#ffffff" size="2">2016-2017</font> </th>
+    <th bgcolor="#336600" width="6%"><font face="Arial" color="#ffffff" size="2">%Share</font> </th>
+	<th bgcolor="#336600" width="10%"><font face="Arial" color="#ffffff" size="2">
+	2017-2018
+	</font> </th>
+	<th bgcolor="#336600" width="6%"><font face="Arial" color="#ffffff" size="2">%Share</font> </th>
+    <th bgcolor="#336600" width="10%"><font face="Arial" color="#ffffff" size="2">%Growth</font></th>
+  	
+  </tr>
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            1.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01012100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           PURE-BRED BREEDING HORSES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    147.25</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7.23</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -95.09
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            2.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01012990
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER HORSES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.44</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.34</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -22.89
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            3.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01013010
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           PURE-BRED BREEDING ASSES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.60</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            4.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01013090
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER ASSES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.86</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            5.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01019030
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MULES AND HINNIES AS LIVESTOCK
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    301.01</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    124.58</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -58.61
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            6.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01019090
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MULES,HINNIES OTHR THN LIVESTOCK
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    12.52</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    43.65</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    248.64
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            7.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01023900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER BUFFALOES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.37</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            8.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01029090
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHERS (EXCLUDING CATTLE AND BUFFALOES)      OTHER THAN PURE-BRED BREEDING
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    14.95</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            9.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01031000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           LIVE SWINE, PURE-BRED BREEDING
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    88.30</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            10.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01039100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           LIVE SWINE,OTHER THAN PURE BRED-BREEDING  WEIGHING LESS THAN 50 KG
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    63.09</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    205.69</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    226.03
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            11.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01039200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           LIVE SWINE OTHER THAN PURE-BRED BREEDING  WEIGHING 50 KG OR MORE
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    60.32</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    283.82</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    370.53
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            12.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01041090
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHERS,EXCLDNG LIVE SHEEP AND LAMB FOR      BRDNG PURPOSE
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    16,116.02</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0087
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7,914.78</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0040
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -50.89
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            13.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01042000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           LIVE GOATS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    35,786.85</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0194
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    32,295.45</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0165
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -9.76
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            14.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01051100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           FOWLS OF SPCS GALLUS DOMES WT&lt;= 185 G
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    62.40</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    73.81</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    18.28
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            15.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01051300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           DUCKS WT&lt;= 185 G
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.18</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            16.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01059900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER LIVE POULTRY WEIGHING &gt; 185G
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    12.85</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    151.81</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    1,081.59
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            17.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01061400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           RABBITS AND HARES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            18.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01061900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER MAMMALS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    5.68</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    31.61</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    456.07
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            19.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01062000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           REPTILES (INCLUDING SNAKES AND TURTLES)
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.12</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            20.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01063200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           PSITTACIFORMES (INCLDNG PARROTS,PARAKEETS,MACAWS AND COCKATOOS)
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.65</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            21.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01063900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER BIRDS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    59.90</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    11.41</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -80.95
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            22.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01064190
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER BEES
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.10</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.98</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    882.80
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            23.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01064990
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER INSECTS EXCL PURELINE STOCK
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    4.02</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            24.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            01069000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER LIVE ANIMALS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.16</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.04</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -96.46
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            25.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02011000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CRCS AND HLF-CRCS OF BOVN ANMLS,FRSH OR CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    3.52</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    24.48</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    595.00
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            26.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02012000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHR CUT OF BOVN ANML WTH BON IN,FRSH/CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.00</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            27.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02013000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           BONELESS MEAT OF BOVN ANMLS, FRSH OR CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    36,513.70</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0197
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    33,937.82</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0173
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -7.05
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            28.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02021000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CRCS HALF-CRCS OF BOVN ANMLS, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    38.72</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    31.25</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -19.29
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            29.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02022000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHR CUT MEAT OF BOVN ANML,FRZN WTH BON IN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.53</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            30.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02023000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           BONELESS MEAT OF BOVINE ANIMALS , FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,499,398.87</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            1.3514
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,441,057.29</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            1.2477
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -2.33
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            31.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02031200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           HAMS,SHLDR AND CUT OF SWINE,FRSH/CHLD,BON IN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.10</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            32.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02031900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER MEAT OF SWINE,FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    44.90</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            33.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02032100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CARCASSES AND HLF-CARCASSES OF SWINE,FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    514.49</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            34.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02032200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           HAMS,SHLDR AND CUT OF SWINE,FRZN,WTH BONE IN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    20.65</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    44.70</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    116.42
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            35.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02032900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER MEAT OF SWINE, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    75.17</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            36.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02041000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CRCS AND HALF-CRCS OF LAMB, FRSH OR CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,455.13</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0013
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    608.56</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -75.21
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            37.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02042100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CRCS AND HLF CRCS OF SHEEP,FRSH OR CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    71,119.43</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0385
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    72,937.73</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0373
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    2.56
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            38.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02042200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHR CUTS WITH BON IN OF SHEEP, FRSH/CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    442.06</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    481.13</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    8.84
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            39.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02042300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           BONELESS MEAT OF SHEEP, FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    81.25</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    8.08</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -90.05
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            40.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02043000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CARCASSES  AND HALF-CARCASSES OF LAMB,FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.55</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.04</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -97.55
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            41.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02044100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CARCASSES AND HALF-CARCASSES OF SHEEP,FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,378.83</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0007
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,730.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0009
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    25.47
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            42.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02044200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER CUTS OF SHEEP WITH BONE IN, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    11,441.54</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0062
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7,736.22</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0040
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -32.38
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            43.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02044300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           BONELESS MEAT OF SHEEP, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    11.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    52.20</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    373.22
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            44.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02045000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT OF GOATS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    4.34</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.98</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -54.30
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            45.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02050000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT OF HORSES, ASSES, MULES, HINNIES,    FRESH, CHILLED OR FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.04</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            46.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02061000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDBL OFFAL OF BOVINE ANMLS,FRSH/CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,496.43</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0008
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    410.80</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -72.55
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            47.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02062100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDIBLE TONGUES OF BOVINE ANIMALS, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    577.06</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,299.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0012
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    298.51
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            48.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02062200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDIBLE LIVERS OF BOVINE ANIMALS, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    4,232.58</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0023
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7,038.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0036
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    66.28
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            49.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02062900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHR EDIBLE OFFAL OF BOVINE ANIMALS,FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    73,877.43</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0399
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    118,683.85</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0607
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    60.65
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            50.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02064100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDIBLE LIVERS OF SWINE, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.11</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            51.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02068010
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDIBLE OFFAL OF SHEEP/GOATS, FRESH/CHILLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    35.85</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    10.97</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -69.41
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            52.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02069010
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EDIBLE OFFAL OF SHEEP/GOATS, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    3.13</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.11</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -64.56
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            53.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02069090
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER EDBLE OFFL OF BVNE ANMLS, FROZN.
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    10.35</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    792.95</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    7,559.28
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            54.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02071100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT/EDBL OFAL OF FOWLS OF THE SPCS GALS  DOMESTICUS NOT CUT IN PIECES,FRES/CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    8.42</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.13</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -98.49
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            55.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02071200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT/EDBL OFAL OF FOWLSOF THE SPCS GALS   DOMESTICUS NOT CUT IN PIECES,FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,102.05</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0011
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,246.80</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0011
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    6.89
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            56.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02071300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CUTS AND OFAL OF FWLS OF THE SPCS GALS      DOMSTCS.FRSH/CHILD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.09</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            57.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02071400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CUTS AND OFAL OF FOWLS OF THE SPECIS GALS   DOMSTCUS, FRZN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    766.54</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,272.96</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0007
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    66.06
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            58.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02072400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT AND EDBL OFAL OF TURKYS WHOL FRSH/CHLD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.01</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            59.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02072700
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CUTS AND OFFAL OF TURKEYS FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    33.10</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            60.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02074500
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           DUCKS; OTHER, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    37.27</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            61.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02075500
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           GEESE; OTHER, FROZEN
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    65.62</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            62.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02101900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHR MEAT OF SWINE,SLTD,IN BRINE,DRD/SMKD
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.01</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            63.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            02102000
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MEAT AND EDBL MEAT OFFAL OF BOVINE ANIMALS
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    35.56</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            64.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03011100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           FRESHWATER ORNAMENTAL FISH
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    508.80</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    460.10</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -9.57
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            65.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03011900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER ORNAMENTAL FISH
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    307.99</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    485.96</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    57.78
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            66.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03019100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           TROUT (SALMO TRUTTA, ONCORHYNCHUS MYKISS  CLARKI AGUABONITA GILAE APACHE AND CHRYGASTR
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2.29</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            67.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03019200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           LIVE EELS (ANGUILLA SPP)
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7.34</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -99.56
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            68.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03019900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER LIVE FISH
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    525.74</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    357.21</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -32.06
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            69.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03021100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           TROUT FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    58.61</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    136.47</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    132.85
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            70.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03021900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER SALMONIDE FRESH OR CHILLED EXCL OF HEADING 030291 TO 030299
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    22,273.21</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0120
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    6,698.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0034
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -69.93
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            71.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03022100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           HALIBUT FRESH OF CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.35</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.11</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -68.74
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            72.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03022300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SOLE FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    42.08</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    104.56</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    148.50
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            73.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03022400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           TURBOTS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.01</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.03</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    472.00
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            74.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03022900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER FLAT FISH FRESH OR CHILLED EXCL OF HEADING 030291 TO 030299
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    108.90</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    52.49</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -51.80
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            75.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03023100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           ALBACORE FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.74</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            76.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03023200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           YELLOWFIN TUNAS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    458.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    513.55</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0003
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    11.98
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            77.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03023300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SKIPJACK TUNA OR STRIPE BELLIED BONITO FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    48.37</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2.11</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -95.64
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            78.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03023500
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           ALTANTIC AND PACIFIC BULEFIN TUNAS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2.67</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            79.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03023900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    24.47</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    69.05</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    182.21
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            80.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           HERRINGS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.93</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.07</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    14.39
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            81.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           ANCHOVIES FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    798.91</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    974.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0005
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    22.00
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            82.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SARDINES FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    142.18</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    271.32</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    90.83
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            83.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           MACKEREL FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    196.09</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    291.68</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    48.75
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            84.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024600
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           COBIA FRESH OF CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2.82</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    42.04</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    1,390.97
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            85.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024700
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SWORD FISH FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    667.09</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,002.35</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0005
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    50.26
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            86.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03024900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER FISH INCL INDIAN MACKERELS, CREVALLES, SILVER POMFRETS, SCADS, CAPELIN, KAWAKAWA FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    19.91</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            87.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03025100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           COD FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    4.21</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    169.49</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    3,924.93
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            88.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03025300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           COAL FISH FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.02</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            89.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03025900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER FISH OF FAMILIES BREGMACEROTIDAE, EUCLICHTHYIDAE, GADIDAE ETC FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    156.08</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    282.91</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    81.26
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            90.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03027100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           TILAPIAS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.32</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    305.37</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    96,843.27
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            91.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03027200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CATFISH FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.75</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    328.73</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0002
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    18,719.97
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            92.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03027300
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           CARP FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    &nbsp;</td></font><td>&nbsp;
+            
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    767.99</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    &nbsp;
+            
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            93.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03027400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           EELS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    33.19</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    44.64</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    34.49
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            94.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03027900
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           OTHER FISH INCL NILE PERCH AND SNAKEHEADS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    2,551.52</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0014
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    20.62</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -99.19
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            95.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028100
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           DOGFISH AND OTHER SHARKS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    3.67</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    7.46</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    103.54
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            96.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028200
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           RAYES AND SKATES FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.12</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.19</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    55.89
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            97.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028400
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SEABASS FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    0.51</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    4.85</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    846.51
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            98.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028500
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           SABREAM FRSH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1.99</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    227.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0001
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    11,355.81
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            99.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028910
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           HILSA ( TENUALOSA ILISHA) FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    8.63</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    62.87</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0000
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    628.36
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+  <tr>
+  <td style="VERTICAL-ALIGN: top"><font size="2">
+            100.
+</font>             
+</td>
+    
+      <td style="VERTICAL-ALIGN: top"><font size="2">
+            03028920
+            
+</font> 
+</td>
+<td style="VERTICAL-ALIGN: top"><font size="2">
+           DARA FRESH OR CHILLED
+     &nbsp;      
+            
+</font> 
+</td>
+    
+<td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    1,037.34</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0006
+</font> 
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    863.16</td></font>
+            <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+            0.0004
+</font>
+</td>
+    
+    <td align=right style="VERTICAL-ALIGN: top"><font size="2">
+    
+    -16.79
+</font> 
+</td>
+      	
+  </tr>
+  
+    
+   <tr><td>&nbsp;</td><td>&nbsp;</td><td><font size="2"><strong>India's Total Export</strong></font></td>
+<td align=right><font size="2"><strong>
+      184,943,355.34
+      </strong></font></td>
+      <td>&nbsp;</td>
+      <td align=right><font size="2"><strong>
+      195,651,452.80
+      </strong></font></td>
+      <td>&nbsp;</td>
+      <td align=right><font size="2"><strong>
+      5.79
+      </strong></font></td>
+   	
+      
+      </tr>
+    
+</table>
+
+
+
+<p align="center">
+
+<br>
+
+</p>
+<P align=right><STRONG><FONT face="" 
+size=4>DOC-NIC</FONT></STRONG></P>
+
+
+</body>
+</html>
